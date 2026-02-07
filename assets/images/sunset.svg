@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <!-- Gradient Definitions -->
+  <defs>
+    <linearGradient id="sunsetSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B6B;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#FFA07A;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#FFB6C1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E6E6FA;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FF8C00;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#FF6347;stop-opacity:0.3" />
+    </radialGradient>
+    <linearGradient id="waterGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFB6C1;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#E6E6FA;stop-opacity:0.8" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky Background -->
+  <rect width="800" height="800" fill="url(#sunsetSky)"/>
+  
+  <!-- Sun -->
+  <circle cx="400" cy="350" r="80" fill="url(#sunGlow)"/>
+  
+  <!-- Sun rays -->
+  <line x1="400" y1="270" x2="400" y2="200" stroke="#FFD700" stroke-width="4" opacity="0.6"/>
+  <line x1="480" y1="350" x2="550" y2="350" stroke="#FFD700" stroke-width="4" opacity="0.6"/>
+  <line x1="320" y1="350" x2="250" y2="350" stroke="#FFD700" stroke-width="4" opacity="0.6"/>
+  <line x1="456" y1="294" x2="506" y2="244" stroke="#FFD700" stroke-width="3" opacity="0.5"/>
+  <line x1="344" y1="294" x2="294" y2="244" stroke="#FFD700" stroke-width="3" opacity="0.5"/>
+  <line x1="456" y1="406" x2="506" y2="456" stroke="#FFD700" stroke-width="3" opacity="0.5"/>
+  <line x1="344" y1="406" x2="294" y2="456" stroke="#FFD700" stroke-width="3" opacity="0.5"/>
+  
+  <!-- Water/Ocean -->
+  <rect y="500" width="800" height="300" fill="url(#waterGradient)"/>
+  
+  <!-- Water reflection lines -->
+  <path d="M 0,520 Q 200,530 400,520 T 800,520" stroke="#FFD700" stroke-width="3" fill="none" opacity="0.4"/>
+  <path d="M 0,550 Q 200,560 400,550 T 800,550" stroke="#FF8C00" stroke-width="2" fill="none" opacity="0.3"/>
+  <path d="M 0,580 Q 200,590 400,580 T 800,580" stroke="#FFB6C1" stroke-width="2" fill="none" opacity="0.3"/>
+  
+  <!-- Couple silhouette - holding hands -->
+  <g transform="translate(300, 450)">
+    <!-- Female -->
+    <ellipse cx="0" cy="0" rx="25" ry="30" fill="#2C2C2C"/>
+    <rect x="-25" y="25" width="50" height="80" rx="25" fill="#2C2C2C"/>
+    <rect x="-25" y="95" width="20" height="70" rx="10" fill="#2C2C2C"/>
+    <rect x="5" y="95" width="20" height="70" rx="10" fill="#2C2C2C"/>
+    
+    <!-- Male -->
+    <ellipse cx="120" cy="-5" rx="28" ry="32" fill="#2C2C2C"/>
+    <rect x="92" y="22" width="56" height="90" rx="28" fill="#2C2C2C"/>
+    <rect x="92" y="102" width="24" height="75" rx="12" fill="#2C2C2C"/>
+    <rect x="124" y="102" width="24" height="75" rx="12" fill="#2C2C2C"/>
+    
+    <!-- Holding hands -->
+    <ellipse cx="50" cy="60" rx="20" ry="12" fill="#2C2C2C"/>
+    <ellipse cx="70" cy="60" rx="20" ry="12" fill="#2C2C2C"/>
+  </g>
+  
+  <!-- Flying birds -->
+  <path d="M 150,150 Q 160,145 170,150" stroke="#2C2C2C" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M 170,150 Q 180,145 190,150" stroke="#2C2C2C" stroke-width="2" fill="none" opacity="0.5"/>
+  
+  <path d="M 600,180 Q 610,175 620,180" stroke="#2C2C2C" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M 620,180 Q 630,175 640,180" stroke="#2C2C2C" stroke-width="2" fill="none" opacity="0.5"/>
+  
+  <!-- Floating hearts -->
+  <path d="M 650,300 C 650,287 662,280 670,280 C 676,280 678,283 678,283 C 678,283 680,280 686,280 C 694,280 706,287 706,300 C 706,316 678,332 678,332 C 678,332 650,316 650,300 Z" fill="#DC143C" opacity="0.5"/>
+  
+  <path d="M 120,250 C 120,240 128,235 134,235 C 138,235 140,237 140,237 C 140,237 142,235 146,235 C 152,235 160,240 160,250 C 160,262 140,274 140,274 C 140,274 120,262 120,250 Z" fill="#FF69B4" opacity="0.5"/>
+</svg>

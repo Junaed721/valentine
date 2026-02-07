@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <!-- Gradient Definitions -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2C2C2C;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="flameGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#FFA500;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#FF6347;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#DC143C;stop-opacity:0.3" />
+    </radialGradient>
+    <radialGradient id="candleGlow" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#FFD700;stop-opacity:0" />
+    </radialGradient>
+    <linearGradient id="waxGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF5F7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFE5EC;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Dark Background -->
+  <rect width="800" height="800" fill="url(#bgGrad)"/>
+  
+  <!-- Candle 1 - Left -->
+  <g transform="translate(250, 400)">
+    <!-- Glow -->
+    <ellipse cx="0" cy="-80" rx="120" ry="150" fill="url(#candleGlow)"/>
+    
+    <!-- Flame -->
+    <ellipse cx="0" cy="-85" rx="18" ry="35" fill="url(#flameGradient)"/>
+    <ellipse cx="0" cy="-90" rx="12" ry="20" fill="#FFD700"/>
+    
+    <!-- Wick -->
+    <rect x="-2" y="-60" width="4" height="15" fill="#2C2C2C"/>
+    
+    <!-- Wax drip -->
+    <path d="M -15,-45 Q -18,-30 -15,-15" stroke="#FFE5EC" stroke-width="3" fill="none" opacity="0.8"/>
+    
+    <!-- Candle body -->
+    <rect x="-30" y="-45" width="60" height="180" rx="5" fill="url(#waxGradient)"/>
+    
+    <!-- Candle base -->
+    <ellipse cx="0" cy="135" rx="35" ry="8" fill="#FFB6C1"/>
+  </g>
+  
+  <!-- Candle 2 - Center (taller) -->
+  <g transform="translate(400, 350)">
+    <!-- Glow -->
+    <ellipse cx="0" cy="-100" rx="130" ry="160" fill="url(#candleGlow)"/>
+    
+    <!-- Flame -->
+    <ellipse cx="0" cy="-105" rx="20" ry="38" fill="url(#flameGradient)"/>
+    <ellipse cx="0" cy="-110" rx="14" ry="22" fill="#FFD700"/>
+    
+    <!-- Wick -->
+    <rect x="-2" y="-75" width="4" height="18" fill="#2C2C2C"/>
+    
+    <!-- Wax drip -->
+    <path d="M 18,-55 Q 20,-35 18,-15" stroke="#FFE5EC" stroke-width="3" fill="none" opacity="0.8"/>
+    
+    <!-- Candle body -->
+    <rect x="-32" y="-55" width="64" height="220" rx="5" fill="url(#waxGradient)"/>
+    
+    <!-- Candle base -->
+    <ellipse cx="0" cy="165" rx="37" ry="9" fill="#FFB6C1"/>
+  </g>
+  
+  <!-- Candle 3 - Right -->
+  <g transform="translate(550, 420)">
+    <!-- Glow -->
+    <ellipse cx="0" cy="-75" rx="115" ry="145" fill="url(#candleGlow)"/>
+    
+    <!-- Flame -->
+    <ellipse cx="0" cy="-80" rx="17" ry="33" fill="url(#flameGradient)"/>
+    <ellipse cx="0" cy="-85" rx="11" ry="19" fill="#FFD700"/>
+    
+    <!-- Wick -->
+    <rect x="-2" y="-55" width="4" height="14" fill="#2C2C2C"/>
+    
+    <!-- Wax drip -->
+    <path d="M -20,-40 Q -22,-25 -20,-10" stroke="#FFE5EC" stroke-width="3" fill="none" opacity="0.8"/>
+    
+    <!-- Candle body -->
+    <rect x="-28" y="-40" width="56" height="160" rx="5" fill="url(#waxGradient)"/>
+    
+    <!-- Candle base -->
+    <ellipse cx="0" cy="120" rx="33" ry="7" fill="#FFB6C1"/>
+  </g>
+  
+  <!-- Floating sparkles -->
+  <circle cx="200" cy="250" r="3" fill="#FFD700" opacity="0.8"/>
+  <circle cx="350" cy="200" r="2" fill="#FFA500" opacity="0.7"/>
+  <circle cx="600" cy="280" r="3" fill="#FFD700" opacity="0.8"/>
+  <circle cx="450" cy="230" r="2" fill="#FFA500" opacity="0.6"/>
+  <circle cx="320" cy="320" r="2" fill="#FFD700" opacity="0.7"/>
+  <circle cx="480" cy="290" r="3" fill="#FFA500" opacity="0.8"/>
+  
+  <!-- Decorative hearts -->
+  <path d="M 150,600 C 150,587 162,580 170,580 C 176,580 178,583 178,583 C 178,583 180,580 186,580 C 194,580 206,587 206,600 C 206,616 178,632 178,632 C 178,632 150,616 150,600 Z" fill="#DC143C" opacity="0.4"/>
+  
+  <path d="M 620,620 C 620,609 630,603 637,603 C 642,603 644,605 644,605 C 644,605 646,603 651,603 C 658,603 668,609 668,620 C 668,633 644,646 644,646 C 644,646 620,633 620,620 Z" fill="#FF69B4" opacity="0.4"/>
+</svg>

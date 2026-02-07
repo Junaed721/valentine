@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <!-- Gradient Definitions -->
+  <defs>
+    <linearGradient id="skyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE5EC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E6E6FA;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="heartGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FF69B4;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#FF69B4;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="800" fill="url(#skyBg)"/>
+  
+  <!-- Couple embracing -->
+  <g transform="translate(400, 380)">
+    <!-- Glow around couple -->
+    <ellipse cx="0" cy="0" rx="180" ry="200" fill="url(#heartGlow)"/>
+    
+    <!-- Female figure - left -->
+    <g transform="translate(-40, 0)">
+      <!-- Head -->
+      <ellipse cx="0" cy="-80" rx="35" ry="40" fill="#2C2C2C" opacity="0.85"/>
+      <!-- Hair -->
+      <path d="M -35,-80 Q -45,-100 -30,-110 Q -15,-115 0,-115 Q 15,-115 30,-110 Q 45,-100 35,-80" fill="#1a1a1a" opacity="0.85"/>
+      <!-- Body -->
+      <rect x="-35" y="-45" width="70" height="100" rx="35" fill="#2C2C2C" opacity="0.85"/>
+      <!-- Arm reaching around -->
+      <ellipse cx="40" cy="0" rx="15" ry="50" fill="#2C2C2C" opacity="0.85" transform="rotate(30 40 0)"/>
+      <!-- Legs -->
+      <rect x="-30" y="45" width="25" height="90" rx="12" fill="#2C2C2C" opacity="0.85"/>
+      <rect x="5" y="45" width="25" height="90" rx="12" fill="#2C2C2C" opacity="0.85"/>
+    </g>
+    
+    <!-- Male figure - right -->
+    <g transform="translate(40, 0)">
+      <!-- Head -->
+      <ellipse cx="0" cy="-85" rx="38" ry="43" fill="#2C2C2C" opacity="0.85"/>
+      <!-- Hair -->
+      <ellipse cx="0" cy="-95" rx="40" ry="25" fill="#1a1a1a" opacity="0.85"/>
+      <!-- Body -->
+      <rect x="-38" y="-47" width="76" height="110" rx="38" fill="#2C2C2C" opacity="0.85"/>
+      <!-- Arm reaching around -->
+      <ellipse cx="-45" cy="0" rx="15" ry="55" fill="#2C2C2C" opacity="0.85" transform="rotate(-30 -45 0)"/>
+      <!-- Legs -->
+      <rect x="-32" y="53" width="28" height="95" rx="14" fill="#2C2C2C" opacity="0.85"/>
+      <rect x="4" y="53" width="28" height="95" rx="14" fill="#2C2C2C" opacity="0.85"/>
+    </g>
+  </g>
+  
+  <!-- Floating hearts around couple -->
+  <g opacity="0.6">
+    <!-- Large hearts -->
+    <path d="M 200,250 C 200,230 220,220 235,220 C 245,220 250,225 250,225 C 250,225 255,220 265,220 C 280,220 300,230 300,250 C 300,275 250,300 250,300 C 250,300 200,275 200,250 Z" fill="#DC143C"/>
+    
+    <path d="M 550,280 C 550,262 568,253 581,253 C 590,253 594,257 594,257 C 594,257 598,253 607,253 C 620,253 638,262 638,280 C 638,302 594,324 594,324 C 594,324 550,302 550,280 Z" fill="#FF69B4"/>
+    
+    <!-- Medium hearts -->
+    <path d="M 150,450 C 150,437 162,430 170,430 C 176,430 178,433 178,433 C 178,433 180,430 186,430 C 194,430 206,437 206,450 C 206,466 178,482 178,482 C 178,482 150,466 150,450 Z" fill="#FFB6C1"/>
+    
+    <path d="M 620,420 C 620,409 630,403 637,403 C 642,403 644,405 644,405 C 644,405 646,403 651,403 C 658,403 668,409 668,420 C 668,433 644,446 644,446 C 644,446 620,433 620,420 Z" fill="#DC143C"/>
+    
+    <!-- Small hearts -->
+    <path d="M 280,180 C 280,172 288,167 294,167 C 298,167 300,169 300,169 C 300,169 302,167 306,167 C 312,167 320,172 320,180 C 320,190 300,200 300,200 C 300,200 280,190 280,180 Z" fill="#FF69B4"/>
+    
+    <path d="M 500,200 C 500,193 507,189 512,189 C 515,189 517,190 517,190 C 517,190 519,189 522,189 C 527,189 534,193 534,200 C 534,209 517,218 517,218 C 517,218 500,209 500,200 Z" fill="#FFB6C1"/>
+    
+    <path d="M 180,580 C 180,573 187,569 192,569 C 195,569 197,570 197,570 C 197,570 199,569 202,569 C 207,569 214,573 214,580 C 214,589 197,598 197,598 C 197,598 180,589 180,580 Z" fill="#DC143C"/>
+    
+    <path d="M 630,550 C 630,544 636,541 640,541 C 643,541 644,542 644,542 C 644,542 645,541 648,541 C 652,541 658,544 658,550 C 658,558 644,566 644,566 C 644,566 630,558 630,550 Z" fill="#FF69B4"/>
+  </g>
+  
+  <!-- Sparkles -->
+  <circle cx="350" cy="200" r="4" fill="#FFD700" opacity="0.7"/>
+  <circle cx="450" cy="220" r="3" fill="#FFD700" opacity="0.6"/>
+  <circle cx="380" cy="600" r="4" fill="#FFD700" opacity="0.7"/>
+  <circle cx="420" cy="620" r="3" fill="#FFD700" opacity="0.6"/>
+  <circle cx="250" cy="350" r="3" fill="#FFD700" opacity="0.6"/>
+  <circle cx="550" cy="380" r="4" fill="#FFD700" opacity="0.7"/>
+</svg>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A romantic Valentine's Day website for couples - Created with love by Junaed Ahmed">
+    <meta name="keywords" content="Valentine's Day, Love, Romance, Couples, February Gift">
+    <title>Happy Valentine's Day 💕 | For Every Couple in Love</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="floating-hearts">
+            <span class="heart">❤️</span>
+            <span class="heart">💕</span>
+            <span class="heart">💖</span>
+            <span class="heart">💗</span>
+            <span class="heart">💝</span>
+            <span class="heart">❤️</span>
+            <span class="heart">💕</span>
+            <span class="heart">💖</span>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">Happy Valentine's Day 💕</h1>
+            <h2 class="hero-subtitle fade-in-delay-1">For Every Couple in Love</h2>
+            <p class="hero-text fade-in-delay-2">
+                Love is the most beautiful journey two hearts can share. It's in the quiet moments, 
+                the shared laughter, and the promises whispered in the night. Today, we celebrate 
+                the connection that makes every heartbeat more meaningful.
+            </p>
+            <a href="#messages" class="cta-button fade-in-delay-3">Explore the Love</a>
+        </div>
+    </section>
+
+    <!-- Valentine Message Section -->
+    <section id="messages" class="message-section">
+        <div class="container">
+            <h2 class="section-title">Words from the Heart</h2>
+            <div class="message-container">
+                <p class="rotating-message active">
+                    Love is not about perfection, it's about connection. It's about finding someone 
+                    who sees your flaws and still chooses to stay, who celebrates your victories 
+                    and comforts you in defeat.
+                </p>
+                <p class="rotating-message">
+                    Every heartbeat feels better when shared. In the rhythm of two hearts beating 
+                    as one, we find the music that makes life worth dancing to.
+                </p>
+                <p class="rotating-message">
+                    True love isn't found, it's built. Day by day, moment by moment, through 
+                    patience, understanding, and the courage to be vulnerable with another soul.
+                </p>
+                <p class="rotating-message">
+                    In your eyes, I found my home. In your smile, I found my peace. In your heart, 
+                    I found my forever. This is the magic of love that transcends all boundaries.
+                </p>
+                <p class="rotating-message">
+                    Love is the gentle touch that says "I'm here." It's the silent understanding 
+                    that needs no words. It's the promise that no matter what storms come, 
+                    we'll weather them together.
+                </p>
+            </div>
+            <div class="message-dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+                <span class="dot" data-index="3"></span>
+                <span class="dot" data-index="4"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Moments of Love</h2>
+            <p class="section-subtitle">Every picture tells a story of connection and warmth</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-image="assets/images/couple-1.svg">
+                    <img src="assets/images/couple-1.svg" alt="Romantic couple moment">
+                    <div class="gallery-overlay">
+                        <span class="view-icon">👁️</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="assets/images/roses.svg">
+                    <img src="assets/images/roses.svg" alt="Beautiful roses">
+                    <div class="gallery-overlay">
+                        <span class="view-icon">👁️</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="assets/images/sunset.svg">
+                    <img src="assets/images/sunset.svg" alt="Romantic sunset">
+                    <div class="gallery-overlay">
+                        <span class="view-icon">👁️</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="assets/images/candles.svg">
+                    <img src="assets/images/candles.svg" alt="Romantic candles">
+                    <div class="gallery-overlay">
+                        <span class="view-icon">👁️</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="assets/images/couple-2.svg">
+                    <img src="assets/images/couple-2.svg" alt="Couple in love">
+                    <div class="gallery-overlay">
+                        <span class="view-icon">👁️</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="assets/images/hearts.svg">
+                    <img src="assets/images/hearts.svg" alt="Romantic hearts">
+                    <div class="gallery-overlay">
+                        <span class="view-icon">👁️</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Lightbox -->
+        <div id="lightbox" class="lightbox">
+            <span class="lightbox-close">&times;</span>
+            <img class="lightbox-image" src="" alt="Gallery image">
+        </div>
+    </section>
+
+    <!-- Personalized Name Section -->
+    <section id="personalize" class="personalize-section">
+        <div class="container">
+            <h2 class="section-title">Your Love Story</h2>
+            <p class="section-subtitle">Make this moment yours</p>
+            
+            <div class="name-inputs">
+                <div class="input-group">
+                    <label for="name1">Your Name</label>
+                    <input type="text" id="name1" placeholder="Enter your name" autocomplete="off">
+                </div>
+                <div class="heart-divider">❤️</div>
+                <div class="input-group">
+                    <label for="name2">Partner's Name</label>
+                    <input type="text" id="name2" placeholder="Enter partner's name" autocomplete="off">
+                </div>
+            </div>
+            
+            <div class="personalized-message">
+                <p id="loveMessage">
+                    <span id="displayName1">You</span> ❤️ <span id="displayName2">Your Love</span>, 
+                    your love story is beautiful
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Interaction Section -->
+    <section id="interact" class="interact-section">
+        <div class="container">
+            <h2 class="section-title">Feel the Love</h2>
+            
+            <div class="interaction-grid">
+                <div class="interaction-card">
+                    <button id="revealBtn" class="interact-button">
+                        Click for a Love Message
+                    </button>
+                    <p id="revealMessage" class="reveal-text"></p>
+                </div>
+                
+                <div class="interaction-card">
+                    <button id="loveBtn" class="interact-button love-button">
+                        I Love You 💖
+                    </button>
+                </div>
+                
+                <div class="interaction-card">
+                    <div id="heartIcon" class="animated-heart">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M50,90 C50,90 10,60 10,35 C10,20 20,10 30,10 C40,10 50,20 50,20 C50,20 60,10 70,10 C80,10 90,20 90,35 C90,60 50,90 50,90 Z" 
+                                  fill="#ff69b4" class="heart-path"/>
+                        </svg>
+                        <p class="heart-label">Click the heart!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Valentine Information Section -->
+    <section id="info" class="info-section">
+        <div class="container">
+            <h2 class="section-title">The Meaning of Valentine's Day</h2>
+            
+            <div class="info-content">
+                <p class="info-text">
+                    Valentine's Day is more than just a date on the calendar—it's a celebration of 
+                    the profound connection between two souls. It's a day to pause from the rush of 
+                    life and remember why we chose each other, why we continue to choose each other, 
+                    every single day.
+                </p>
+                
+                <p class="info-text">
+                    Couples celebrate this day not because tradition demands it, but because love 
+                    deserves to be honored. It's about expressing gratitude for the person who makes 
+                    ordinary moments extraordinary, who turns a house into a home, and who transforms 
+                    life's journey into an adventure worth taking.
+                </p>
+                
+                <p class="info-text">
+                    Love is the gentle care in difficult times, the shared joy in moments of triumph, 
+                    and the unwavering support that says, "I believe in us." It's the foundation upon 
+                    which we build our dreams, the comfort we seek in uncertainty, and the light that 
+                    guides us through darkness.
+                </p>
+                
+                <p class="info-text">
+                    Today, we celebrate bonding—the invisible thread that weaves two lives into one 
+                    beautiful tapestry. We celebrate the courage to be vulnerable, the strength to 
+                    forgive, and the wisdom to grow together. This is the essence of Valentine's Day: 
+                    a reminder that love, in all its forms, is the greatest gift we can give and receive.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="footer" class="footer-section">
+        <div class="container">
+            <div class="footer-quote">
+                <p>"Love is the greatest gift of all"</p>
+            </div>
+            
+            <div class="footer-share">
+                <p>Share this with someone you love ❤️</p>
+            </div>
+            
+            <div class="footer-credit">
+                <p>Created with love by <strong>Junaed Ahmed</strong> for couples ❤️</p>
+            </div>
+            
+            <div class="footer-copyright">
+                <p>&copy; 2026 Valentine's Day Gift | All hearts reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

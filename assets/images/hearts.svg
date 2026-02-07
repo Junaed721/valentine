@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <!-- Gradient Definitions -->
+  <defs>
+    <linearGradient id="pinkBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF0F5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFE5EC;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="heartGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF1744;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DC143C;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="heartGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF69B4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF1744;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="heartGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFB6C1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF69B4;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="glowEffect" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FF69B4;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#FF69B4;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="800" fill="url(#pinkBg)"/>
+  
+  <!-- Center glow -->
+  <ellipse cx="400" cy="400" rx="350" ry="350" fill="url(#glowEffect)"/>
+  
+  <!-- Large center heart -->
+  <g transform="translate(400, 350)">
+    <ellipse cx="0" cy="0" rx="120" ry="120" fill="url(#glowEffect)"/>
+    <path d="M 0,-80 C 0,-110 40,-130 70,-130 C 90,-130 100,-120 100,-120 C 100,-120 110,-130 130,-130 C 160,-130 200,-110 200,-80 C 200,-30 100,60 100,60 C 100,60 0,-30 0,-80 Z" 
+          fill="url(#heartGrad1)" 
+          transform="translate(-100, 0)"/>
+    <!-- Heart shine -->
+    <ellipse cx="-40" cy="-60" rx="25" ry="35" fill="#FFFFFF" opacity="0.3" transform="rotate(-20 -40 -60)"/>
+  </g>
+  
+  <!-- Top left hearts -->
+  <g transform="translate(180, 180)">
+    <path d="M 0,-40 C 0,-55 20,-65 35,-65 C 45,-65 50,-60 50,-60 C 50,-60 55,-65 65,-65 C 80,-65 100,-55 100,-40 C 100,-15 50,25 50,25 C 50,25 0,-15 0,-40 Z" 
+          fill="url(#heartGrad2)" 
+          transform="translate(-50, 0)"/>
+  </g>
+  
+  <g transform="translate(220, 280)">
+    <path d="M 0,-30 C 0,-42 15,-50 26,-50 C 34,-50 38,-46 38,-46 C 38,-46 42,-50 50,-50 C 61,-50 76,-42 76,-30 C 76,-12 38,15 38,15 C 38,15 0,-12 0,-30 Z" 
+          fill="url(#heartGrad3)" 
+          transform="translate(-38, 0)"/>
+  </g>
+  
+  <!-- Top right hearts -->
+  <g transform="translate(580, 200)">
+    <path d="M 0,-38 C 0,-52 18,-62 32,-62 C 42,-62 46,-58 46,-58 C 46,-58 50,-62 60,-62 C 74,-62 92,-52 92,-38 C 92,-16 46,20 46,20 C 46,20 0,-16 0,-38 Z" 
+          fill="url(#heartGrad1)" 
+          transform="translate(-46, 0)"/>
+  </g>
+  
+  <g transform="translate(620, 300)">
+    <path d="M 0,-28 C 0,-38 13,-46 23,-46 C 30,-46 33,-43 33,-43 C 33,-43 36,-46 43,-46 C 53,-46 66,-38 66,-28 C 66,-13 33,10 33,10 C 33,10 0,-13 0,-28 Z" 
+          fill="url(#heartGrad2)" 
+          transform="translate(-33, 0)"/>
+  </g>
+  
+  <!-- Bottom left hearts -->
+  <g transform="translate(150, 520)">
+    <path d="M 0,-35 C 0,-48 17,-57 30,-57 C 39,-57 43,-53 43,-53 C 43,-53 47,-57 56,-57 C 69,-57 86,-48 86,-35 C 86,-15 43,18 43,18 C 43,18 0,-15 0,-35 Z" 
+          fill="url(#heartGrad3)" 
+          transform="translate(-43, 0)"/>
+  </g>
+  
+  <g transform="translate(200, 600)">
+    <path d="M 0,-32 C 0,-44 16,-52 28,-52 C 36,-52 40,-49 40,-49 C 40,-49 44,-52 52,-52 C 64,-52 80,-44 80,-32 C 80,-14 40,14 40,14 C 40,14 0,-14 0,-32 Z" 
+          fill="url(#heartGrad1)" 
+          transform="translate(-40, 0)"/>
+  </g>
+  
+  <!-- Bottom right hearts -->
+  <g transform="translate(580, 550)">
+    <path d="M 0,-36 C 0,-49 18,-58 32,-58 C 41,-58 45,-54 45,-54 C 45,-54 49,-58 58,-58 C 72,-58 90,-49 90,-36 C 90,-16 45,19 45,19 C 45,19 0,-16 0,-36 Z" 
+          fill="url(#heartGrad2)" 
+          transform="translate(-45, 0)"/>
+  </g>
+  
+  <g transform="translate(550, 630)">
+    <path d="M 0,-30 C 0,-41 15,-49 26,-49 C 33,-49 37,-46 37,-46 C 37,-46 41,-49 48,-49 C 59,-49 74,-41 74,-30 C 74,-13 37,12 37,12 C 37,12 0,-13 0,-30 Z" 
+          fill="url(#heartGrad3)" 
+          transform="translate(-37, 0)"/>
+  </g>
+  
+  <!-- Small decorative hearts scattered -->
+  <path d="M 320,150 C 320,143 327,139 332,139 C 335,139 337,140 337,140 C 337,140 339,139 342,139 C 347,139 354,143 354,150 C 354,159 337,168 337,168 C 337,168 320,159 320,150 Z" fill="#FF69B4" opacity="0.6"/>
+  
+  <path d="M 450,180 C 450,174 456,171 460,171 C 463,171 464,172 464,172 C 464,172 465,171 468,171 C 472,171 478,174 478,180 C 478,188 464,196 464,196 C 464,196 450,188 450,180 Z" fill="#FFB6C1" opacity="0.6"/>
+  
+  <path d="M 280,450 C 280,444 286,441 290,441 C 293,441 294,442 294,442 C 294,442 295,441 298,441 C 302,441 308,444 308,450 C 308,458 294,466 294,466 C 294,466 280,458 280,450 Z" fill="#DC143C" opacity="0.6"/>
+  
+  <path d="M 520,480 C 520,475 525,472 529,472 C 531,472 532,473 532,473 C 532,473 533,472 535,472 C 539,472 544,475 544,480 C 544,487 532,494 532,494 C 532,494 520,487 520,480 Z" fill="#FF69B4" opacity="0.6"/>
+  
+  <!-- Sparkles -->
+  <circle cx="380" cy="250" r="4" fill="#FFD700" opacity="0.8"/>
+  <circle cx="420" cy="270" r="3" fill="#FFD700" opacity="0.7"/>
+  <circle cx="350" cy="520" r="4" fill="#FFD700" opacity="0.8"/>
+  <circle cx="450" cy="540" r="3" fill="#FFD700" opacity="0.7"/>
+  <circle cx="250" cy="380" r="3" fill="#FFD700" opacity="0.6"/>
+  <circle cx="550" cy="400" r="4" fill="#FFD700" opacity="0.8"/>
+</svg>
